@@ -123,7 +123,7 @@ Import the `Hospital_API.postman_collection.json` file into Postman to explore a
 
 ## 📝 License
 
-This project is licensed under the ISC License.
+No license required.
 
 ## 👨‍💻 Author
 
